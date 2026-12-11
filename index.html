@@ -3,311 +3,252 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dendukuri Bharathi Devi — Portfolio</title>
+  <title>Dendukuri Bharathi Devi — AI &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of Dendukuri Bharathi Devi — AI & Full-Stack Engineer building production-ready AI interfaces, full-stack web apps, and edge-IoT telemetry workflows." />
+  <link rel="canonical" href="https://dbharathi9599.github.io/bharathi-portfolio/" />
+
+  <!-- Social-Share Preview (Open Graph + Twitter Card) -->
+  <meta property="og:title" content="Dendukuri Bharathi Devi — AI & Full-Stack Engineer" />
+  <meta property="og:description" content="Production-ready AI interfaces, full-stack web apps, and edge-IoT systems." />
+  <meta property="og:url" content="https://dbharathi9599.github.io/bharathi-portfolio/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Dendukuri Bharathi Devi — AI & Full-Stack Engineer" />
+  <meta name="twitter:description" content="Production-ready AI interfaces, full-stack web apps, and edge-IoT systems." />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%231E293B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='14'%3EDB%3C/text%3E%3Ccircle cx='28' cy='8' r='3.5' fill='%232563EB'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --slate: #1E293B;
       --muted: #475569;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --border: #e2e8f0;
-      --pill-bg: #eff6ff;
+      --accent: #2563EB;
+      --accent-hover: #1D4ED8;
+      --success: #059669;
+      --border: #E2E8F0;
     }
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
     }
-    .container {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 32px 20px 64px;
+    main {
+      max-width: 680px;
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 36px 32px;
     }
-    header {
-      margin-bottom: 32px;
+    .brand { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+    .mark {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: var(--slate); color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 13px;
+      display: grid; place-items: center; position: relative;
     }
-    .eyebrow {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--accent);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      margin: 0 0 8px;
+    .mark::after {
+      content: ""; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); position: absolute; top: 5px; right: 5px;
+    }
+    .badge {
+      font-size: 12px; font-weight: 500; color: var(--accent);
+      background: #EFF6FF; border: 1px solid #BFDBFE;
+      padding: 4px 10px; border-radius: 999px;
     }
     h1 {
-      font-size: clamp(1.75rem, 4vw, 2.5rem);
-      line-height: 1.2;
-      margin: 0 0 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700;
+      font-size: clamp(1.55rem, 4.5vw, 2.05rem); line-height: 1.2; margin-bottom: 12px;
     }
-    .lead {
-      font-size: 1.05rem;
-      color: var(--muted);
-      margin: 0 0 24px;
+    .claim { color: var(--muted); font-size: 1rem; line-height: 1.6; margin-bottom: 20px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+    .pill-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 10px 15px; border-radius: 8px;
+      border: 1px solid var(--border); background: var(--bg);
+      color: var(--ink); font-size: 0.88rem; font-weight: 500; text-decoration: none;
     }
-    .cta-row {
+    .pill-link:hover { border-color: var(--accent); color: var(--accent); }
+    .pill-link--primary { background: var(--accent); border-color: var(--accent); color: #FFFFFF; }
+    .pill-link--primary:hover { background: var(--accent-hover); color: #FFFFFF; }
+    .proof-section, .contact-section { border-top: 1px solid var(--border); padding-top: 20px; margin-bottom: 24px; }
+    .proof-section h2, .contact-section h2 { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; margin-bottom: 10px; }
+    .proof-grid { display: grid; gap: 10px; }
+    .proof-item { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+    .proof-title { font-weight: 600; font-size: 0.92rem; margin-bottom: 3px; }
+    .proof-meta { font-size: 0.84rem; color: var(--muted); line-height: 1.45; }
+    .contact-sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+    .form-grid { display: grid; gap: 12px; }
+    label { display: block; font-size: 0.85rem; font-weight: 500; color: var(--slate); margin-bottom: 4px; }
+    input, textarea {
+      width: 100%; font-family: inherit; font-size: 16px; color: var(--ink);
+      background: var(--bg); border: 1px solid #CBD5E1; border-radius: 8px; padding: 10px 12px;
+    }
+    .submit-btn {
+      min-height: 46px; background: var(--accent); color: #FFFFFF; border: none;
+      border-radius: 8px; font-family: inherit; font-size: 0.95rem; font-weight: 600;
+      cursor: pointer; padding: 12px 20px;
+    }
+    .form-status { font-size: 0.9rem; font-weight: 500; margin-top: 4px; min-height: 22px; }
+    .form-status.ok { color: var(--success); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
       display: flex;
+      justify-content: space-between;
+      align-items: center;
       flex-wrap: wrap;
       gap: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
     }
-    .btn-primary,
-    .btn-secondary {
+    .grad-badge {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      padding: 10px 18px;
-      border-radius: 9999px;
+      gap: 6px;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      color: var(--accent-hover);
       font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      cursor: pointer;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-      border: 1px solid var(--accent);
-    }
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-      transform: translateY(-1px);
-    }
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-    .btn-secondary:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      transform: translateY(-1px);
-    }
-    .proof-strip {
-      margin-bottom: 32px;
-    }
-    .section-title {
-      font-size: 1.15rem;
-      margin: 0 0 14px;
-    }
-    .proof-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-    @media (min-width: 640px) {
-      .proof-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-    .proof-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03);
-    }
-    .proof-tag {
-      display: inline-block;
-      align-self: flex-start;
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--pill-bg);
-      padding: 3px 8px;
-      border-radius: 9999px;
-      margin-bottom: 6px;
-    }
-    .proof-card h3 {
-      font-size: 0.98rem;
-      line-height: 1.35;
-      margin: 0 0 6px;
-    }
-    .proof-card p {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin: 0;
-    }
-    .proof-link {
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: var(--accent);
       text-decoration: none;
     }
-    .proof-link:hover {
-      text-decoration: underline;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
-    }
-    h2 {
-      font-size: 1.35rem;
-      margin: 0 0 8px;
-    }
-    .form-sub {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin: 0 0 20px;
-    }
-    .field {
-      margin-bottom: 16px;
-    }
-    label {
-      display: block;
-      font-size: 0.88rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
-    input,
-    textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      font: inherit;
-      font-size: 0.95rem;
-      background: #ffffff;
-      color: var(--text);
-    }
-    input:focus,
-    textarea:focus {
-      outline: 2px solid rgba(37, 99, 235, 0.2);
-      border-color: var(--accent);
-    }
-    textarea {
-      min-height: 110px;
-      resize: vertical;
-    }
-    .form-status {
-      margin-top: 12px;
-      font-size: 0.9rem;
-      color: var(--muted);
+    .grad-badge:hover { background: #DBEAFE; }
+    @media (max-width: 480px) {
+      body { padding: 14px; }
+      main { padding: 22px 18px; }
+      .pill-link { width: 100%; }
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <header>
-      <p class="eyebrow">B.Tech Computer Science · AI &amp; Frontend Systems</p>
-      <h1>Dendukuri Bharathi Devi</h1>
-      <p class="lead">
-        Frontend engineer and AI systems builder crafting accessible, responsive web interfaces and production-ready interactive experiences.
-      </p>
-      <div class="cta-row">
-        <a class="btn-primary" href="#contact">Send an Inquiry</a>
-        <a class="btn-secondary" href="https://www.linkedin.com/in/d-bharathi-devi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="btn-secondary" href="https://github.com/dbharathi9599" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn-secondary" href="buttons-demo.html">Motion Demo</a>
-        <a class="btn-secondary" href="mailto:d.bharathi9599@gmail.com">Email</a>
-      </div>
-    </header>
+  <main>
+    <div class="brand">
+      <div class="mark">DB</div>
+      <span class="badge">AI &amp; Full-Stack Engineer</span>
+    </div>
+    <h1>Dendukuri Bharathi Devi</h1>
+    <p class="claim">
+      I build production-ready AI interfaces, full-stack web apps, and edge-IoT systems
+      that turn complex models and live telemetry into fast, verifiable user workflows.
+    </p>
+    <div class="links">
+      <a class="pill-link pill-link--primary" href="#contact">Send an Inquiry</a>
+      <a class="pill-link" href="https://github.com/dbharathi9599" target="_blank" rel="noopener">GitHub</a>
+      <a class="pill-link" href="https://www.linkedin.com/in/d-bharathi-devi" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill-link" href="./buttons-demo.html">Motion Demo</a>
+      <a class="pill-link" href="mailto:d.bharathi9599@gmail.com">Email</a>
+    </div>
 
-    <section class="proof-strip" aria-labelledby="proof-heading">
-      <h2 id="proof-heading" class="section-title">Selected Proof &amp; Systems</h2>
+    <section class="proof-section" aria-labelledby="proof-heading">
+      <h2 id="proof-heading">Selected Proof &amp; Systems</h2>
       <div class="proof-grid">
-        <article class="proof-card">
-          <div>
-            <span class="proof-tag">AI &amp; Scoring</span>
-            <h3>ATS Resume Score Analyzer</h3>
-            <p>Deterministic keyword, formatting, and job-description match diagnostics with actionable resume feedback.</p>
-          </div>
-          <a class="proof-link" href="https://github.com/dbharathi9599" target="_blank" rel="noopener noreferrer">Explore System &rarr;</a>
-        </article>
-        <article class="proof-card">
-          <div>
-            <span class="proof-tag">IoT &amp; Optimization</span>
-            <h3>Smart EV Charging Station Optimizer</h3>
-            <p>ESP32-powered smart EV charging system featuring dynamic load management and real-time slot allocation.</p>
-          </div>
-          <a class="proof-link" href="https://github.com/dbharathi9599/-ESP32-EV-Charging-Station" target="_blank" rel="noopener noreferrer">View Repository &rarr;</a>
-        </article>
-        <article class="proof-card">
-          <div>
-            <span class="proof-tag">Design Architecture</span>
-            <h3>StudyMatePlus Global Theme System</h3>
-            <p>Multi-theme design token architecture with persistent user preference sync and WCAG-compliant contrast.</p>
-          </div>
-          <a class="proof-link" href="https://github.com/dbharathi9599/StudyMatePlus" target="_blank" rel="noopener noreferrer">View Repository &rarr;</a>
-        </article>
+        <div class="proof-item">
+          <div class="proof-title">ATS Resume Score Analyzer &bull; React + FastAPI</div>
+          <div class="proof-meta">End-to-end keyword &amp; semantic resume-job matching engine returning real-time gap breakdowns and actionable edits.</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-title">Smart EV Charging Station Optimizer &bull; ThingsBoard Edge IoT</div>
+          <div class="proof-meta">Rule-chain telemetry pipeline dynamically allocating shared current across BAY1 and BAY2 under live load limits.</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-title">StudyMatePlus Global Theme System &bull; GSSoC Open-Source PR</div>
+          <div class="proof-meta">Shipped accessible dark/light theme persistence in the global navigation bar with zero layout shift.</div>
+        </div>
       </div>
     </section>
 
-    <section id="contact" class="card" aria-labelledby="contact-heading">
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
       <h2 id="contact-heading">Get in Touch</h2>
-      <p class="form-sub">Have a project, internship, or collaboration in mind? Send a message below.</p>
-      <form id="inquiry-form" action="https://api.web3forms.com/submit" method="POST">
+      <p class="contact-sub">Share an AI engineering role, internship opportunity, or project collaboration inquiry.</p>
+      <form id="inquiryForm" class="form-grid">
         <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
-        <input type="hidden" name="subject" value="New Portfolio Inquiry" />
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" required placeholder="Your name" />
+        <div>
+          <label for="senderName">Name</label>
+          <input id="senderName" name="name" type="text" required placeholder="Your name" />
         </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        <div>
+          <label for="senderEmail">Email</label>
+          <input id="senderEmail" name="email" type="email" required placeholder="you@company.com" />
         </div>
-        <div class="field">
+        <div>
           <label for="message">Message</label>
-          <textarea id="message" name="message" required placeholder="Tell me about your project or inquiry..."></textarea>
+          <textarea id="message" name="message" rows="3" required placeholder="Role details, project scope, or collaboration inquiry..."></textarea>
         </div>
-        <button class="btn-primary" type="submit">Send Message</button>
-        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        <button id="submitBtn" class="submit-btn" type="submit">Send Inquiry</button>
+        <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
       </form>
     </section>
+
+    <footer>
+      <span>&copy; 2026 Dendukuri Bharathi Devi</span>
+      <a class="grad-badge" href="https://internship-badge.netlify.app/" target="_blank" rel="noopener">
+        &#10003; FlyRank AI Internship Graduate
+      </a>
+    </footer>
   </main>
 
   <script>
-    const form = document.getElementById('inquiry-form');
-    const statusEl = document.getElementById('form-status');
-    const FALLBACK_EMAIL = 'd.bharathi9599@gmail.com';
+    const form = document.getElementById('inquiryForm');
+    const btn = document.getElementById('submitBtn');
+    const statusEl = document.getElementById('formStatus');
+    let inFlight = false;
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const data = new FormData(form);
-      const accessKey = (data.get('access_key') || '').toString().trim();
-      const name = (data.get('name') || '').toString().trim();
-      const email = (data.get('email') || '').toString().trim();
-      const message = (data.get('message') || '').toString().trim();
+      if (inFlight) return;
+      const formData = new FormData(form);
+      const nameVal = (formData.get('name') || '').toString().trim();
+      const emailVal = (formData.get('email') || '').toString().trim();
+      const msgVal = (formData.get('message') || '').toString().trim();
+      if (!nameVal || !emailVal || msgVal.length < 3) return;
 
-      const mailtoHref = `mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent('Portfolio Inquiry from ' + name)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
-
+      const accessKey = formData.get('access_key');
       if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-        statusEl.innerHTML = `Opening your email client to send directly to <a href="${mailtoHref}">${FALLBACK_EMAIL}</a>.`;
-        window.location.href = mailtoHref;
+        window.location.href = `mailto:d.bharathi9599@gmail.com?subject=Portfolio%20Inquiry%20from%20${encodeURIComponent(nameVal)}&body=From:%20${encodeURIComponent(nameVal)}%20(${encodeURIComponent(emailVal)})%0A%0A${encodeURIComponent(msgVal)}`;
+        statusEl.className = 'form-status ok';
+        statusEl.textContent = '✓ Opening your mail client to send directly to d.bharathi9599@gmail.com.';
         return;
       }
 
-      statusEl.textContent = 'Sending inquiry...';
+      inFlight = true;
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
       try {
         const res = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify(Object.fromEntries(data))
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ access_key: accessKey, name: nameVal, email: emailVal, message: msgVal })
         });
-        const result = await res.json();
-        if (res.ok && result.success) {
-          statusEl.textContent = 'Thank you! Your inquiry has been sent.';
+        const data = await res.json();
+        if (res.ok && data.success) {
+          statusEl.className = 'form-status ok';
+          statusEl.textContent = '✓ Inquiry delivered! I will reply shortly.';
           form.reset();
-        } else {
-          throw new Error(result.message || 'Submission failed');
         }
-      } catch (err) {
-        statusEl.innerHTML = `Serverless delivery unavailable right now. <a href="${mailtoHref}">Send via email instead</a>.`;
-        window.location.href = mailtoHref;
+      } finally {
+        inFlight = false;
+        btn.disabled = false;
+        btn.textContent = 'Send Inquiry';
       }
     });
   </script>
+
+  <!-- Free Privacy-Friendly Analytics (replace YOUR_CODE after creating free GoatCounter site) -->
+  <script data-goatcounter="https://YOUR_CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
